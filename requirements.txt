@@ -1,0 +1,8 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+python-telegram-bot==20.7
+pyrogram==2.0.106
+tgcrypto==1.2.5
+aiohttp==3.9.1
+requests==2.31.0
+gunicorn==21.2.0
